@@ -1,3 +1,4 @@
+import privacy from "./path-privacy.cjs";
 import {spawnSync} from "node:child_process";
 import {createHash} from "node:crypto";
 import {copyFileSync,constants,lstatSync,mkdirSync,mkdtempSync,readdirSync,readFileSync,writeFileSync} from "node:fs";
@@ -87,6 +88,11 @@ export function run(root) {
   if(!/^host: x86_64-pc-windows-msvc\s*$/m.test(exec("rustc",["-vV"],true)))
     throw Error("Rust x86_64-pc-windows-msvc is required.");
   exec("cargo",["--version"]);
+  const sysroot=exec("rustc",["--print","sysroot"],true).trim();
+  if(!sysroot)throw Error("Rust sysroot unavailable");
+  const prefixes=privacy.roots(env,root,sysroot);
+  env.CARGO_ENCODED_RUSTFLAGS=privacy.compileFlags(env,prefixes);
+  delete env.RUSTFLAGS;
   cwd=stageSource(root);
   console.log("Build folder:",cwd);
   env.CARGO_TARGET_DIR=join(cwd,"src-tauri","target");
@@ -101,6 +107,11 @@ export function run(root) {
   exec(process.execPath,["node_modules/@tauri-apps/cli/tauri.js","build","--ci","--bundles","nsis","--","--locked"]);
   if(locks.some((path,i)=>hash(path)!==initial[i]))throw Error("Dependency lock changed");
   const out=collect(cwd);
+  const setup=readdirSync(out).find(n=>/\.exe$/i.test(n)&&n!=="Miqranema.exe");
+  if(!setup)throw Error("Missing installer");
+  const paths=privacy.report(readFileSync(join(out,"Miqranema.exe")),readFileSync(join(out,setup)),env,prefixes);
+  console.log(paths.summary);
+  if(paths.review)throw Error("Path review required. Keep build output private.");
   console.log("M5_BUILD_OK\n"+out);
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)) {

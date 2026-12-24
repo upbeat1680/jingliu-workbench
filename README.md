@@ -49,7 +49,7 @@ npm run build
 
 The web build writes to dist. The Node suite uses local data and synthetic fixtures. The separate browser harness is for supervised Windows development. It opens a browser and uses a local debugging endpoint. It is outside the default checks.
 
-For the Windows x64 preview, see [build prerequisites and checks](docs/M5.md) before running Build-Windows.cmd. This source snapshot does not include an installer. The native build and physical printing still need verification for this version.
+For the Windows x64 preview, see [build prerequisites and checks](docs/M5.md) before running Build-Windows.cmd. This source snapshot does not include an installer. One Windows x64 build with path remapping passed a local installation check and seven manual desktop checks. They covered startup, arrows, highlighting and undo, canceling a save, saving a copy, reopening after restart, and print preview. Physical printing, uninstall and upgrade have not been tested in that run. See the [test scope and limits](docs/M5.md#windows-0513).
 
 ## Development
 
