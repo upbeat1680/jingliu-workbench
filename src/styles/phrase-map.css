@@ -1,0 +1,127 @@
+/* Keep the diagram legible when tools, notes, and all links share a window. */
+.phrase-title .detail-toggle {font:var(--sf-type-control);color:var(--sf-text-secondary);gap:4px;}
+.phrase-title .detail-toggle[aria-pressed=true] {background:var(--sf-selected);color:var(--sf-accent);}
+.map-history svg {fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round;}
+.phrasing[data-map=false] .map-history svg,.phrasing[data-map=true] .map-history span {display:none;}
+.phrase-row .grip.landing {opacity:1;cursor:crosshair;}
+.grip.landing i {width:13px;height:13px;border-radius:50%;background:var(--sf-bg);border:2px solid var(--sf-accent);}
+.grip.landing:hover i,.grip.landing:focus-visible i,.grip.landing[data-source=true] i {background:var(--sf-accent);}
+.grip.landing:disabled:not([data-source=true]) {visibility:hidden;}
+.phrasing[data-map=true] {
+  --subordinate:light-dark(#c28a13,#eec367);
+  & .phrase-tools {background:var(--sf-bg);padding-inline:16px;gap:2px;}
+  & .phrase-tools :is(.draw-action,.reference-action,.mark-toggle):not([aria-pressed=true]) {background:transparent;}
+  & .phrase-tools .mark-toggle[aria-pressed=true] {background:var(--sf-selected);}
+  & .phrase-tools button:hover {background:var(--sf-hover);}
+  & .phrase-tools :is(.map-history,.multi-action,.erase) {color:var(--sf-text-secondary);justify-content:center;}
+  & .phrase-tools .erase:hover {color:var(--sf-danger);}
+  & .phrase-tools .multi-action[aria-pressed=true] {color:var(--sf-on-accent);background:var(--sf-accent);}
+  & .phrase-tools select {min-height:30px;border-color:var(--sf-border);font:var(--sf-type-control);}
+  & .phrase-title {padding-block:15px 12px;gap:6px;}
+  & .phrase-title h1 {font-size:19px;}
+  & .phrase-title>span {font:var(--sf-type-caption);color:var(--sf-text-secondary);}
+  & .phrase-title .source-credit summary {font:var(--sf-type-caption);}
+  & .phrase-title .show-lines {background:var(--sf-bg);color:var(--sf-text);}
+  & .phrase-title .phrase-zoom {gap:0;}
+  & .phrase-tip,& .trail {display:none;}
+  & .word-links {padding:0 0 9px;gap:5px;}
+  & .word-links > div {background:transparent;}
+  & .word-links button {font-size:12px;min-height:26px;}
+  & .word-links .refs-only:not([aria-pressed=true]) {border:0;padding-inline:0 8px;}
+  & .word-links .edit-ref,& .word-links .remove-ref {color:var(--sf-text-secondary);}
+  & .phrases {padding-block:12px 16px;}
+  & .phrases .phrase-row {
+    position:relative;box-shadow:none;min-height:48px;padding-block:4px;
+    border:none;grid-template-columns:var(--ref-width,60px) minmax(0,1fr) 126px;
+  }
+  & .phrases .phrase-row:is([data-referenced=true],[data-arrow=word]) {padding-block:9px;}
+  & .phrases .phrase-row:not([data-multi=true],[data-preview=true]) {background:transparent;}
+  & .phrases .phrase-row[data-current=true]:not([data-multi=true]) {
+    background:color-mix(in srgb,var(--sf-selected) 43%,transparent);
+    border-radius:5px;
+  }
+  & .phrases .phrase-row[data-multi=true] {background:var(--sf-selected);}
+  & .phrases .number-tag {background:transparent;color:var(--sf-text-secondary);border-radius:4px;
+    min-height:30px;padding:2px;gap:0;}
+  & .phrases .number-tag small {font-weight:500;font-size:12px;color:inherit;}
+  & .number-tag:has(small) b {display:none;}
+  & .number-tag:hover,& .phrases .phrase-row:is([data-current=true],[data-multi=true]) .number-tag {
+    background:var(--sf-selected);color:var(--sf-accent);
+  }
+  & .phrases [data-current=true] .number-tag small {font-weight:700;}
+  & .row-tags {gap:4px;padding-inline-end:6px;align-content:center;}
+  & .row-tags .root-label {display:none;}
+  & .row-tags .phrase-parent {background:transparent;padding:2px;min-width:24px;
+    font-weight:500;color:var(--sf-text-secondary);border:0;}
+  & .phrase-row:not([data-current=true]) .phrase-parent .phrase-full {display:none;}
+  & .phrase-row[data-current=true] .phrase-parent {color:var(--sf-accent);font-weight:600;background:transparent;}
+  & .row-tags .phrase-parent:hover {background:var(--sf-selected);}
+  & .row-tags .class-tag {padding:0 2px;background:transparent;border:none;color:var(--sf-text-secondary);}
+  & .phrase-row .grip:not(.landing) {opacity:.27;cursor:ew-resize;}
+  & .phrase-row:is(:hover,:focus-within,[data-current=true],[data-preview=true]) .grip {opacity:1;}
+  & .phrase-row .grip svg {width:11px;height:15px;}
+  & .phrase-row textarea:focus:not(:focus-visible) {outline:none;}
+  & .phrase-row textarea:focus-visible {outline:1px dotted var(--sf-control-border);outline-offset:1px;}
+  & .dependency-lines g[data-kind]:not([data-weight]) {stroke-width:1.9;}
+  & .dependency-lines g[data-branch=false] {opacity:.84;}
+  & .dependency-lines g[data-individual=true][data-branch=true]:not([data-weight]) .route {stroke-width:2.25;}
+  & .map-relation {min-height:20px;min-width:0;max-width:100%;padding:0;white-space:normal;
+    background:none;color:var(--sf-relation-concession);font:var(--sf-type-relation);line-height:16px;}
+  & [data-arrow=word] .map-relation {color:var(--head-word);}
+  & .map-relation bdi {overflow-wrap:anywhere;min-width:0;}
+  & .map-relation[data-custom=true] {color:color-mix(in srgb,var(--label-ink) 58%,var(--sf-text));}
+  & [data-pick=true] .map-relation {pointer-events:none;}
+  & .map-relation[data-spot=side] {padding:0 2px;}
+  & .map-relation:hover:not(:disabled) {text-decoration:underline;text-underline-offset:3px;}
+  & .map-relation[data-spot]:not([data-spot=side]) {
+    position:absolute;left:var(--label-x);top:50%;transform:translateY(-50%);width:max-content;
+    min-height:18px;z-index:2;white-space:nowrap;
+  }
+  & .row-tags .map-relation[data-spot=arm] {transform:translateY(calc(-100% - 2px));}
+  & [data-rtl=true] .map-relation[data-spot]:not([data-spot=side]) {left:auto;right:var(--label-x);}
+}
+@media(min-width:761px){
+  .phrasing[data-active-mode=phrase] .phrases {--indent:68px;--phrase-inset:43px;}
+  .phrasing[data-active-mode=phrase] .phrase-row .grip {inset-inline-start:-37px;}
+  .phrasing[data-map=true] .phrase-tools :is(.draw-action,.mark-toggle,button:nth-child(3)) {
+    margin-inline-start:8px;position:relative;
+  }
+  .phrasing[data-map=true] .phrase-tools :is(.draw-action,.mark-toggle,button:nth-child(3))::before {
+    content:"";position:absolute;left:-5px;height:16px;border-left:1px solid var(--sf-border);
+  }
+}
+@media(max-width:760px){
+  .phrasing[data-map=true] .phrases .phrase-row {grid-template-columns:var(--ref-width,44px) minmax(0,1fr) 48px;}
+  .phrasing[data-map=true] .phrase-title {padding-block:6px;gap:4px;}
+  .phrasing[data-map=true] .phrase-title h1 {font-size:17px;flex-basis:100%;}
+  .phrasing[data-map=true] .phrase-tools {padding-inline:5px;}
+  .phrasing[data-map=true] .phrase-row .row-tags {padding-inline-end:0;}
+}
+@media(pointer:coarse),(forced-colors:active) {
+  .phrasing[data-map=true] .phrase-row .grip:not(.landing) {opacity:1;}
+}
+@media(forced-colors:active) {
+  .phrasing[data-map=true] .phrase-row:is([data-current=true],[data-multi=true]) {outline:2px solid Highlight;}
+  .phrasing[data-map=true] .dependency-lines g[data-branch=false] {opacity:1;}
+  .grip.landing i {border-color:ButtonText;}
+}
+.phrasing[data-calm=true][data-map=true] {
+  & .phrase-view .phrase-row:not(.sf-hit) {background:none;outline:none;}
+  & .phrases .phrase-row {grid-template-columns:var(--ref-width,60px) minmax(0,1fr) 82px;}
+  & .phrase-row .grip,& .row-tags .phrase-parent,& .row-tags .annotation svg {visibility:hidden;}
+  & .row-tags .phrase-parent {display:none;}
+  & .phrases .phrase-row[data-current] .number-tag {background:none;color:var(--sf-text-secondary);}
+  & .row-tags button:disabled {opacity:1;cursor:default;}
+  & .phrase-row textarea {cursor:text;}
+  & .phrase-row textarea:focus-visible {outline:none;}
+  & .phrase-row .number-tag:focus-visible {outline:2px solid var(--sf-focus);}
+  & .phrase-row:focus-within .number-tag {color:var(--sf-accent);text-decoration:underline;text-underline-offset:4px;}
+  & .dependency-lines g[data-branch=false] {opacity:1;}
+}
+
+@media(max-width:760px){
+  .phrasing[data-calm=true][data-map=true] .phrases .phrase-row {grid-template-columns:var(--ref-width,44px) minmax(0,1fr) 46px;}
+}
+@media(forced-colors:active) {
+  .phrasing[data-map=true] .row-tags .map-relation:disabled {color:CanvasText;}
+}

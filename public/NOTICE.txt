@@ -1,0 +1,39 @@
+ScriptureFlow / 经流 — source preview
+
+Copyright (C) 2026 ScriptureFlow contributors
+SPDX-License-Identifier: GPL-3.0-only
+
+You may redistribute and modify the original software under the GNU General
+Public License, version 3 only. It comes without any warranty. See LICENSE
+in the source distribution or https://www.gnu.org/licenses/gpl-3.0.html.
+
+The program license does not change the terms for the following texts.
+The book data in src/scripture/data.json is a collection of separately
+encoded texts grouped by language and book. Verse numbers and text were
+reformatted and compressed from eBible.org VPL. Apparatus is omitted.
+See docs/SCRIPTURE_SOURCES.md for the source identifiers and checksums.
+
+zh — Chinese Union Version, Simplified (cmn-cu89s)
+Public domain per https://ebible.org/details.php?id=cmn-cu89s
+
+he — Westminster Leningrad Codex, text only (hboWLC)
+Open Scriptures Hebrew Bible Project
+Public domain per https://ebible.org/details.php?id=hboWLC
+
+el — The Greek New Testament: SBL Edition (SBLGNT)
+Michael W. Holmes, editor. Copyright 2010 by the Society of Biblical
+Literature and Logos Bible Software. Creative Commons Attribution 4.0
+International. See LICENSES/CC-BY-4.0.txt and
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/Faithlife/SBLGNT
+https://ebible.org/details.php?id=grcsbl
+Text reformatted by verse without critical apparatus. Preserve attribution,
+identify any further modifications and keep the license link with excerpts.
+
+en — World English Bible (engwebp)
+Public domain per https://ebible.org/details.php?id=engwebp
+World English Bible is a trademark of eBible.org.
+
+Analyses, examples and visual markings are separate from the texts.
+No endorsement by the text providers is implied.
+Dependencies remain under their respective licenses. See docs/DEPENDENCIES.md.

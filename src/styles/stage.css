@@ -1,0 +1,33 @@
+.canvas { overflow: auto; min-height: 100px; }
+.canvas:focus-visible { outline-offset: -2px; }
+.stage { position: relative; display: flex; border-block: 1px solid var(--sf-border); min-width: min-content; }
+table { border-spacing: 0; table-layout: fixed; width: 100%; }
+th, td { border-left: 1px solid var(--sf-border); overflow-wrap: anywhere; }
+tr > :last-child { border-right: 1px solid var(--sf-border); }
+tbody :is(th, td) { border-top: 1px solid var(--sf-border); }
+tbody tr:hover { background: var(--sf-hover); }
+th, .chart span { padding: 0; color: var(--sf-text-secondary); }
+thead th, .chart span {
+  background: var(--sf-sidebar);
+  font: var(--sf-type-control);
+  line-height: var(--sf-heading);
+}
+td { padding: var(--sf-cell-y) var(--sf-cell-x); vertical-align: middle; }
+.chart { position: relative; flex: none; }
+.chart span { display: block; text-align: center; }
+.chart svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.chart path { stroke: currentColor; stroke-width: var(--sf-stroke); fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.chart rect { fill: var(--sf-bg); stroke: currentColor; stroke-opacity: .55; }
+.chart text { fill: currentColor; }
+.chart text, .probe { font: var(--sf-type-relation); }
+.probe { position: absolute; width: max-content; visibility: hidden; pointer-events: none; }
+.probe span { display: block; }
+@media (forced-colors: active) {
+  .chart :is(path, rect, text) { forced-color-adjust: none; }
+  .chart path { stroke: CanvasText; stroke-width: 2; }
+  .chart rect { stroke: CanvasText; fill: Canvas; stroke-opacity: 1; }
+  .chart text { fill: CanvasText; }
+  .chart .concession path { stroke-dasharray: 6 4; }
+  .chart .purpose path { stroke-dasharray: 2 4; }
+  .chart .unknown path { stroke-dasharray: 8 3 2 3; }
+}

@@ -1,0 +1,356 @@
+{
+  "books": {
+    "GEN": {
+      "zh": "创世记",
+      "en": "Genesis",
+      "short": "创"
+    },
+    "EXO": {
+      "zh": "出埃及记",
+      "en": "Exodus",
+      "short": "出"
+    },
+    "LEV": {
+      "zh": "利未记",
+      "en": "Leviticus",
+      "short": "利"
+    },
+    "NUM": {
+      "zh": "民数记",
+      "en": "Numbers",
+      "short": "民"
+    },
+    "DEU": {
+      "zh": "申命记",
+      "en": "Deuteronomy",
+      "short": "申"
+    },
+    "JOS": {
+      "zh": "约书亚记",
+      "en": "Joshua",
+      "short": "书"
+    },
+    "JDG": {
+      "zh": "士师记",
+      "en": "Judges",
+      "short": "士"
+    },
+    "RUT": {
+      "zh": "路得记",
+      "en": "Ruth",
+      "short": "得"
+    },
+    "1SA": {
+      "zh": "撒母耳记上",
+      "en": "1 Samuel",
+      "short": "撒上"
+    },
+    "2SA": {
+      "zh": "撒母耳记下",
+      "en": "2 Samuel",
+      "short": "撒下"
+    },
+    "1KI": {
+      "zh": "列王纪上",
+      "en": "1 Kings",
+      "short": "王上"
+    },
+    "2KI": {
+      "zh": "列王纪下",
+      "en": "2 Kings",
+      "short": "王下"
+    },
+    "1CH": {
+      "zh": "历代志上",
+      "en": "1 Chronicles",
+      "short": "代上"
+    },
+    "2CH": {
+      "zh": "历代志下",
+      "en": "2 Chronicles",
+      "short": "代下"
+    },
+    "EZR": {
+      "zh": "以斯拉记",
+      "en": "Ezra",
+      "short": "拉"
+    },
+    "NEH": {
+      "zh": "尼希米记",
+      "en": "Nehemiah",
+      "short": "尼"
+    },
+    "EST": {
+      "zh": "以斯帖记",
+      "en": "Esther",
+      "short": "斯"
+    },
+    "JOB": {
+      "zh": "约伯记",
+      "en": "Job",
+      "short": "伯"
+    },
+    "PSA": {
+      "zh": "诗篇",
+      "en": "Psalms",
+      "short": "诗"
+    },
+    "PRO": {
+      "zh": "箴言",
+      "en": "Proverbs",
+      "short": "箴"
+    },
+    "ECC": {
+      "zh": "传道书",
+      "en": "Ecclesiastes",
+      "short": "传"
+    },
+    "SNG": {
+      "zh": "雅歌",
+      "en": "Song of Songs",
+      "short": "歌"
+    },
+    "ISA": {
+      "zh": "以赛亚书",
+      "en": "Isaiah",
+      "short": "赛"
+    },
+    "JER": {
+      "zh": "耶利米书",
+      "en": "Jeremiah",
+      "short": "耶"
+    },
+    "LAM": {
+      "zh": "耶利米哀歌",
+      "en": "Lamentations",
+      "short": "哀"
+    },
+    "EZK": {
+      "zh": "以西结书",
+      "en": "Ezekiel",
+      "short": "结"
+    },
+    "DAN": {
+      "zh": "但以理书",
+      "en": "Daniel",
+      "short": "但"
+    },
+    "HOS": {
+      "zh": "何西阿书",
+      "en": "Hosea",
+      "short": "何"
+    },
+    "JOL": {
+      "zh": "约珥书",
+      "en": "Joel",
+      "short": "珥"
+    },
+    "AMO": {
+      "zh": "阿摩司书",
+      "en": "Amos",
+      "short": "摩"
+    },
+    "OBA": {
+      "zh": "俄巴底亚书",
+      "en": "Obadiah",
+      "short": "俄"
+    },
+    "JON": {
+      "zh": "约拿书",
+      "en": "Jonah",
+      "short": "拿"
+    },
+    "MIC": {
+      "zh": "弥迦书",
+      "en": "Micah",
+      "short": "弥"
+    },
+    "NAM": {
+      "zh": "那鸿书",
+      "en": "Nahum",
+      "short": "鸿"
+    },
+    "HAB": {
+      "zh": "哈巴谷书",
+      "en": "Habakkuk",
+      "short": "哈"
+    },
+    "ZEP": {
+      "zh": "西番雅书",
+      "en": "Zephaniah",
+      "short": "番"
+    },
+    "HAG": {
+      "zh": "哈该书",
+      "en": "Haggai",
+      "short": "该"
+    },
+    "ZEC": {
+      "zh": "撒迦利亚书",
+      "en": "Zechariah",
+      "short": "亚"
+    },
+    "MAL": {
+      "zh": "玛拉基书",
+      "en": "Malachi",
+      "short": "玛"
+    },
+    "MAT": {
+      "zh": "马太福音",
+      "en": "Matthew",
+      "short": "太"
+    },
+    "MRK": {
+      "zh": "马可福音",
+      "en": "Mark",
+      "short": "可"
+    },
+    "LUK": {
+      "zh": "路加福音",
+      "en": "Luke",
+      "short": "路"
+    },
+    "JHN": {
+      "zh": "约翰福音",
+      "en": "John",
+      "short": "约"
+    },
+    "ACT": {
+      "zh": "使徒行传",
+      "en": "Acts",
+      "short": "徒"
+    },
+    "ROM": {
+      "zh": "罗马书",
+      "en": "Romans",
+      "short": "罗"
+    },
+    "1CO": {
+      "zh": "哥林多前书",
+      "en": "1 Corinthians",
+      "short": "林前"
+    },
+    "2CO": {
+      "zh": "哥林多后书",
+      "en": "2 Corinthians",
+      "short": "林后"
+    },
+    "GAL": {
+      "zh": "加拉太书",
+      "en": "Galatians",
+      "short": "加"
+    },
+    "EPH": {
+      "zh": "以弗所书",
+      "en": "Ephesians",
+      "short": "弗"
+    },
+    "PHP": {
+      "zh": "腓立比书",
+      "en": "Philippians",
+      "short": "腓"
+    },
+    "COL": {
+      "zh": "歌罗西书",
+      "en": "Colossians",
+      "short": "西"
+    },
+    "1TH": {
+      "zh": "帖撒罗尼迦前书",
+      "en": "1 Thessalonians",
+      "short": "帖前"
+    },
+    "2TH": {
+      "zh": "帖撒罗尼迦后书",
+      "en": "2 Thessalonians",
+      "short": "帖后"
+    },
+    "1TI": {
+      "zh": "提摩太前书",
+      "en": "1 Timothy",
+      "short": "提前"
+    },
+    "2TI": {
+      "zh": "提摩太后书",
+      "en": "2 Timothy",
+      "short": "提后"
+    },
+    "TIT": {
+      "zh": "提多书",
+      "en": "Titus",
+      "short": "多"
+    },
+    "PHM": {
+      "zh": "腓利门书",
+      "en": "Philemon",
+      "short": "门"
+    },
+    "HEB": {
+      "zh": "希伯来书",
+      "en": "Hebrews",
+      "short": "来"
+    },
+    "JAS": {
+      "zh": "雅各书",
+      "en": "James",
+      "short": "雅"
+    },
+    "1PE": {
+      "zh": "彼得前书",
+      "en": "1 Peter",
+      "short": "彼前"
+    },
+    "2PE": {
+      "zh": "彼得后书",
+      "en": "2 Peter",
+      "short": "彼后"
+    },
+    "1JN": {
+      "zh": "约翰一书",
+      "en": "1 John",
+      "short": "约一"
+    },
+    "2JN": {
+      "zh": "约翰二书",
+      "en": "2 John",
+      "short": "约二"
+    },
+    "3JN": {
+      "zh": "约翰三书",
+      "en": "3 John",
+      "short": "约三"
+    },
+    "JUD": {
+      "zh": "犹大书",
+      "en": "Jude",
+      "short": "犹"
+    },
+    "REV": {
+      "zh": "启示录",
+      "en": "Revelation",
+      "short": "启"
+    }
+  },
+  "editions": {
+    "zh": {
+      "editionId": "cmn-cu89s",
+      "editionVersion": "f9264d61e7abc7cd",
+      "entries": 31021
+    },
+    "he": {
+      "editionId": "hboWLC",
+      "editionVersion": "29288bf1dc07127f",
+      "entries": 23213
+    },
+    "el": {
+      "editionId": "grcsbl",
+      "editionVersion": "c988cf06edc14786",
+      "entries": 7939
+    },
+    "en": {
+      "editionId": "engwebp",
+      "editionVersion": "a6df38da0fa7f92b",
+      "entries": 31098
+    }
+  }
+}

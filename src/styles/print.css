@@ -1,0 +1,15 @@
+@page { size: A4 landscape; margin: 12mm; }
+/* Apply before pagination so the same row measurements drive the printed SVG. */
+.app.printing { color-scheme: light; height: auto; width: 270mm; display: block; }
+.printing :is(header, .toolbar, aside, footer) { display: none; }
+.printing :is(.workspace, main, .canvas) { display: block; overflow: visible; outline: none; }
+.printing article { padding: 0; height: auto; display: block; }
+.printing td { padding: 8px; }
+.printing tr { break-inside: avoid; }
+.printing .heading { margin-bottom: 12px; }
+.printing tbody tr:hover { background: transparent; }
+@media print {
+  .app { color-scheme: light !important; }
+  header, .toolbar, aside, footer { display: none; }
+  .canvas { overflow: visible; }
+}

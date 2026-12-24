@@ -1,0 +1,100 @@
+.app { height: 100dvh; display: flex; flex-direction: column; }
+header, strong, .toolbar, footer, .local, .heading, aside p {
+  display: flex;
+  align-items: center;
+  gap: var(--sf-space-4);
+}
+header, .toolbar, footer { flex: none; background: var(--sf-toolbar); padding: 0 14px; }
+header, .toolbar { border-bottom: 1px solid var(--sf-border); }
+header { min-height: 36px; gap: 4px; }
+strong { font: var(--sf-type-section); margin-right: 18px; }
+strong span { font: var(--sf-type-control); }
+strong .icon { color: var(--sf-accent); width: var(--sf-icon-brand); height: var(--sf-icon-brand); }
+.toolbar { min-height: 44px; padding-block: 4px; }
+.toolbar .popover { left: auto; right: 0; }
+.files, .font-size { gap: 2px; }
+.files, .density { border-left: 1px solid var(--sf-border); padding-left: 8px; }
+.files { margin-right: 10px; }
+.more { display: none; }
+.workspace { position: relative; flex: 1; display: flex; min-height: 0; }
+aside {
+  position: relative;
+  background: var(--sf-sidebar);
+  flex: none;
+  border-right: 1px solid var(--sf-border);
+}
+nav { height: 100%; display: flex; flex-direction: column; overflow: auto; padding: 0 10px; }
+h2 { margin: 20px 8px 6px; }
+aside button { padding: 6px 8px; gap: 8px; margin-bottom: 2px; }
+aside bdi { text-overflow: ellipsis; overflow: hidden; }
+aside [aria-current=true] {
+  color: var(--sf-accent);
+  background: var(--sf-selected);
+  font-weight: 600;
+  box-shadow: inset 3px 0 var(--sf-accent);
+}
+[role=separator] {
+  position: absolute;
+  inset-block: 0;
+  right: calc(var(--sf-grip) / -2);
+  width: var(--sf-grip);
+  cursor: col-resize;
+  touch-action: none;
+}
+[role=separator]:is(:hover, :focus-visible) { background: var(--sf-accent); }
+aside section { margin-top: 24px; padding-bottom: 12px; border-top: 1px solid var(--sf-border); }
+aside p { margin: 8px; font: var(--sf-type-control); }
+aside i { border-top: 2px solid currentColor; width: 18px; }
+@media (forced-colors: active) {
+  aside .concession i { border-top-style: dashed; }
+  aside .purpose i { border-top-style: dotted; }
+}
+main { overflow: auto; min-width: 0; flex: 1; }
+article {
+  margin-inline: auto;
+  max-width: 1800px;
+  padding: var(--sf-space-8) var(--sf-gutter) 8px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.heading { margin-bottom: 14px; flex-wrap: wrap; gap: 12px; }
+.badge { padding: 2px 6px; font: var(--sf-type-caption); border-radius: var(--sf-radius-xs); color: var(--sf-accent); background: var(--sf-selected); }
+.note { margin: 10px 0 0; color: var(--sf-text-secondary); font: var(--sf-type-caption); }
+footer { border-top: 1px solid var(--sf-border); min-height: 26px; font: var(--sf-type-caption); padding-block: 3px; gap: 18px; color: var(--sf-text-secondary); }
+.local { color: var(--sf-accent); }
+.local i { border-radius: 50%; background: currentColor; width: 6px; height: 6px; }
+@media screen and (max-width:1199px) {
+  article { padding-inline: 16px; }
+  .toolbar .modes button { padding-inline: 8px; }
+}
+@media screen and (max-width:959px) {
+  aside { position: absolute; inset: 0 auto 0 0; z-index: 3; box-shadow: var(--sf-shadow-popup); }
+  .toolbar { padding-inline: 8px; gap: 4px; }
+  .files { margin-right: 0; }
+  .toolbar .modes .icon { display: none; }
+}
+@media screen and (max-width:799px) {
+  .files, .density { display: none; }
+  .more { display: block; }
+  article { padding: 12px; }
+}
+@media screen and (max-width:620px) {
+  .toolbar .modes .icon { display: block; }
+  .toolbar .modes span, .columns summary span, strong span, .local { display: none; }
+  header, .toolbar { flex-wrap: wrap; padding-inline: 6px; }
+  strong { font-size: .8125rem; margin-right: 0; }
+  header summary { padding-inline: 4px; }
+  .app .popover { position: fixed; inset: 92px 8px auto; }
+  footer { gap: 6px; flex-wrap: wrap; }
+}
+@media screen and (max-width:440px) {
+  strong { font-size: 0; gap: 0; }
+  .font-size { display: none; }
+  .toolbar .modes button { padding-inline: 5px; }
+}
+@media screen and (max-height:400px) {
+  article { padding-block: 6px; }
+  .heading { margin-bottom: 4px; }
+  .note { margin-top: 4px; }
+}

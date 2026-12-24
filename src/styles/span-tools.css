@@ -1,0 +1,50 @@
+.phrasing .word-shadow.pen-probe{visibility:visible;opacity:0;z-index:8;pointer-events:auto;}
+.phrasing .phrase-text .span-preview {position:absolute;pointer-events:none;z-index:3;
+ background:color-mix(in srgb,var(--sf-accent) 19%,transparent);outline:1px solid var(--sf-accent);border-radius:2px;}
+.app.phrasing[data-pen] .phrases textarea.pen-sweeping::selection {background:transparent;}
+.phrase-popup .indent-palette{padding:9px;}
+.phrase-popup .indent-levels{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:7px;}
+.phrase-popup .indent-levels button{border:1px solid var(--sf-border);font-weight:600;}
+.phrase-popup .step-from small,.phrase-popup .step-to small {font-size:15px;color:var(--sf-accent);max-width:45%;overflow:hidden;text-overflow:ellipsis;}
+@media(max-width:620px){
+ .phrase-popup .indent-palette{grid-column:1/-1;}
+ .phrase-popup[data-kind=row] .quick-layout{grid-column:1/-1;}
+}
+.phrasing .reading-tools .proof-open {color:var(--sf-accent);}
+.reading-proof {position:fixed;inset:0;z-index:150;display:flex;flex-direction:column;background:var(--sf-sidebar);}
+.proof-tools,.proof-tools>div,.proof-head,.proof-foot {display:flex;align-items:center;gap:8px;}
+.proof-tools {background:var(--sf-surface);border-bottom:1px solid var(--sf-border);padding:8px 16px;flex-wrap:wrap;}
+.proof-tools strong {margin-inline-end:auto;}
+.proof-tools>div {gap:0;border:1px solid var(--sf-border);border-radius:6px;}
+.proof-tools button[aria-pressed=true]{background:var(--sf-selected);color:var(--sf-accent);}
+.proof-tools span{font:var(--sf-type-caption);}
+.proof-pages {overflow:auto;flex:1;padding:18px;background:var(--sf-pressed);}
+.reading-proof .proof-page {width:792px;height:1120px;position:relative;box-sizing:border-box;overflow:hidden;
+  background:white;color:#172d32;color-scheme:light;margin:0 auto 18px;padding:32px 44px;print-color-adjust:exact;}
+.reading-proof[data-wide=true] .proof-page{width:1120px;height:792px;}
+.proof-head,.proof-foot {justify-content:space-between;color:#11695f;font:500 12px/1.45 var(--sf-ui);}
+.proof-head {height:46px;border-bottom:1px solid #d3e0df;margin-bottom:10px;}
+.proof-title {font:600 19px/1.3 var(--sf-ui);text-overflow:ellipsis;white-space:nowrap;overflow:hidden;}
+.proof-head span,.proof-foot b {flex:none;}
+.proof-crop {position:relative;overflow:hidden;pointer-events:none;}
+.proof-foot {position:absolute;inset:auto 44px 20px;border-top:1px solid #d3e0df;padding-top:8px;font-size:10px;color:#496263;overflow-wrap:anywhere;}
+.proof-foot b {color:#11695f;}
+.proof-page .phrases .restore-line {color:transparent!important;font-size:0!important;gap:0!important;}
+.proof-page .restore-line bdi {color:var(--sf-text-secondary);font-size:12px;}
+.proof-page .restore-line::after {content:" · · ·";font-size:12px;color:var(--sf-text-secondary);}
+@media print{
+ html:has(.reading-proof),body:has(.reading-proof),#root:has(.reading-proof),.phrasing[data-layer=proof],.reading-proof,.proof-pages{
+  display:block!important;height:auto!important;width:auto!important;position:static!important;overflow:visible!important;margin:0!important;padding:0!important;}
+ .phrasing[data-layer=proof]>:not(.reading-proof),.reading-proof>.proof-tools{display:none!important;}
+ .reading-proof .proof-page{page:sf-tall;break-after:page;break-inside:avoid;margin:0;}
+ .reading-proof[data-wide=true] .proof-page{page:sf-wide;}
+ .reading-proof .proof-page:last-child{break-after:auto;}
+}
+/* Isolate the full-length arrow layer so it cannot generate a trailing sheet. */
+.reading-proof .proof-page {display:block;contain:strict;overflow:clip;}
+.reading-proof .proof-crop {contain:strict;overflow:clip;}
+.reading-proof .proof-crop .phrases {border-color:transparent;}
+@media screen and (max-width:840px){
+  .reading-proof .proof-pages {padding:10px;}
+  .reading-proof .proof-tools strong {display:none;}
+}

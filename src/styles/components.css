@@ -1,0 +1,68 @@
+button, select, summary {
+  border: 0;
+  border-radius: var(--sf-radius-sm);
+  background: transparent;
+  color: inherit;
+  font: var(--sf-type-control);
+  padding: 4px 8px;
+  min-height: var(--sf-control);
+  min-width: var(--sf-control);
+  cursor: pointer;
+  transition: background-color var(--sf-duration-fast);
+}
+button, summary, label, .column, .modes, .files, .font-size {
+  display: flex;
+  align-items: center;
+  gap: var(--sf-space-3);
+}
+button, summary, select, output, label { white-space: nowrap; }
+button:hover, summary:hover, select:hover, details[open] summary { background: var(--sf-hover); }
+.popover button:hover, .popover summary:hover, button:active { background: var(--sf-pressed); }
+button:disabled, input:disabled { opacity: .5; cursor: default; }
+:focus-visible {
+  outline: var(--sf-focus-width) solid var(--sf-focus);
+  outline-offset: var(--sf-focus-offset);
+  z-index: 2;
+}
+.icon { width: var(--sf-icon); height: var(--sf-icon); flex: none; }
+.spacer { flex: 1; }
+option { color: var(--sf-text); background: var(--sf-surface); }
+details { position: relative; }
+summary .icon:last-child:not(:only-child) { width: var(--sf-icon-sm); }
+.popover {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 4px);
+  z-index: 5;
+  min-width: min(240px, 92vw);
+  max-height: calc(100dvh - 110px);
+  max-width: calc(100vw - 16px);
+  overflow: auto;
+  padding: 8px;
+  background: var(--sf-surface);
+  border: var(--sf-border-width) solid var(--sf-border);
+  border-radius: var(--sf-radius-md);
+  box-shadow: var(--sf-shadow-popup);
+}
+.popover button, aside button { width: 100%; }
+.popover button[aria-pressed=true]::after { content: "✓"; }
+kbd, .popover select { margin-left: auto; }
+kbd { padding-left: 14px; color: var(--sf-text-secondary); }
+label, input { cursor: pointer; }
+label { padding: 5px 8px; min-height: var(--sf-control); }
+input[type=range] { flex: 1; min-width: 60px; width: 118px; }
+fieldset { border: 0; padding: 4px; margin: 0; min-width: 0; }
+legend { padding: 0 8px; }
+.column label { min-width: 96px; }
+output { min-width: 36px; text-align: center; }
+.modes { gap: 2px; border-radius: var(--sf-radius-md); background: var(--sf-pressed); padding: 2px; }
+.modes button { justify-content: center; padding-inline: 12px; }
+.modes button[aria-pressed=true] { background: var(--sf-accent); color: var(--sf-on-accent); }
+.modes button[aria-pressed=true]::after { content: none; }
+.modes button:focus-visible { outline-offset: 0; box-shadow: 0 0 0 2px var(--sf-bg); }
+@media (forced-colors: active) {
+  button, select, summary, .popover { border: 1px solid ButtonText; }
+  .app [aria-pressed=true], .app [aria-current=true] { outline: 1px solid Highlight; text-decoration: underline; }
+  .app :focus-visible { outline: 3px solid Highlight; outline-offset: 1px; }
+  .app .canvas:focus-visible { outline-offset: -3px; }
+}

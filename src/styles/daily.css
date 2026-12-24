@@ -1,0 +1,64 @@
+.my-projects,.open-report,.local-state,.sf-row button,.sf-entry-title button,.store-now,.dismiss {color:var(--sf-accent);}
+.my-projects {background:var(--sf-selected);}
+.local-state {padding:0 6px;min-height:20px;font:var(--sf-type-caption);}
+.local-state[data-state=error],.sf-error,.sf-row .danger {color:var(--sf-danger);}
+.local-state[data-state=fork] {color:var(--sf-relation-concession);}
+.phrasing dialog.sf-window {width:700px;max-width:94vw;max-height:85vh;padding:0 22px 18px;}
+.sf-heading,.sf-entry-title,.sf-row,.shelf-actions,.report-tools {display:flex;align-items:center;flex-wrap:wrap;gap:7px;}
+.sf-heading {position:sticky;top:0;background:var(--sf-surface);border-bottom:1px solid var(--sf-border);z-index:3;padding-block:14px;}
+.phrasing .sf-heading h2,.report h2 {margin:0;color:var(--sf-text);font:var(--sf-type-section);}
+.shelf-actions {margin:10px 0;justify-content:space-between;}
+.shelf-actions label,.report-tools label {display:flex;align-items:center;gap:6px;}
+.sf-help,.sf-entry small,.sf-empty {font:var(--sf-type-control);color:var(--sf-text-secondary);}
+.sf-search,.sf-row input {width:100%;min-width:0;color:var(--sf-text);background:var(--sf-bg);border:1px solid var(--sf-control-border);border-radius:6px;padding:9px;font:var(--sf-type-body);}
+.sf-search {margin:12px 0;}
+.sf-row input {flex:1;}
+.sf-entry {border-top:1px solid var(--sf-border);padding:12px 0;overflow-wrap:anywhere;}
+.sf-entry-title .resume {font:var(--sf-type-section);padding:0;white-space:normal;overflow-wrap:anywhere;text-align:left;max-width:100%;}
+.sf-entry-title .resume:disabled {opacity:1;color:var(--sf-text);}
+.sf-entry-title b {font:var(--sf-type-caption);color:var(--sf-accent);background:var(--sf-selected);padding:2px 6px;border-radius:4px;}
+.sf-row {gap:4px;margin:6px 0 0 -6px;}
+.sf-row button {padding-inline:6px;}
+.sf-row .danger {margin-left:auto;}
+.report {display:flex;flex-direction:column;position:fixed;inset:0;background:var(--sf-sidebar);z-index:40;}
+.report-tools {padding:10px 16px;background:var(--sf-bg);border-bottom:1px solid var(--sf-border);}
+.report-tools.secondary {padding-block:6px;background:var(--sf-toolbar);}
+.report-tools select {width:auto;}
+.report-tools output {min-width:50px;text-align:center;}
+.report-tools button {color:var(--sf-accent);}
+.report>p {font:var(--sf-type-control);color:var(--sf-text-secondary);padding:7px 16px;}
+.phrasing .report .papers {overflow:auto;flex:1;margin:0;padding:24px;background:var(--sf-pressed);}
+.sheet {display:none;background:white;margin-inline:auto;max-width:1216px;}
+.vertical .sheet {max-width:860px;}
+.sheet.current {display:block;}
+.sheet>svg {display:block;width:100%;height:auto;forced-color-adjust:none;}
+@media(max-width:1120px){.phrasing header strong {display:none;}}
+@media(max-width:860px){
+  .phrasing header {gap:3px;padding-inline:5px;}
+  .phrasing header button {padding-inline:5px;}
+  .phrasing .report .papers {padding:8px;}
+  .report-tools {padding:6px;gap:3px;}
+  .report-tools h2 {display:none;}
+}
+@media(max-width:520px){
+  .phrasing header .spacer {display:none;}
+  .phrasing header button {font-size:12px;}
+  .phrasing header .primary {padding-inline:5px;}
+  .phrasing header .icon {display:none;}
+  .phrasing header {justify-content:space-between;}
+  .report-tools select {padding:5px;}
+  .report-tools .spacer {display:none;}
+  .phrasing .report .sheet {min-width:650px;}
+}
+@page sf-wide {size:A4 landscape;margin:0;}
+@page sf-tall {size:A4 portrait;margin:0;}
+@media print {
+  html:has(.report),body:has(.report),#root:has(.report),.phrasing[data-layer=report] {
+    display:block!important;height:auto!important;overflow:visible!important;width:auto!important;margin:0!important;padding:0!important;}
+  .phrasing[data-layer=report]>:not(.report),.report>:not(.papers){display:none!important;}
+  .phrasing .report,.phrasing .report .papers {display:block;position:static;padding:0;margin:0;overflow:visible;background:white;}
+  .report .sheet {display:block;break-after:page;break-inside:avoid;max-width:none;min-width:0;print-color-adjust:exact;}
+  .report .sheet:last-child {break-after:auto;}
+  .horizontal .sheet {page:sf-wide;width:296.6mm;}
+  .vertical .sheet {page:sf-tall;width:209.6mm;}
+}

@@ -1,0 +1,23 @@
+:root {
+  --sf-ui: system-ui, "Segoe UI", "Microsoft YaHei UI", sans-serif;
+  --sf-zh: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  --sf-he: "SBL Hebrew", "Ezra SIL", "Times New Roman", serif;
+  --sf-el: "Palatino Linotype", "Times New Roman", serif;
+  --sf-en: Georgia, "Times New Roman", serif;
+  --sf-type-title: 600 1.3125rem/1.333 var(--sf-ui);
+  --sf-type-section: 600 .9375rem/1.467 var(--sf-ui);
+  --sf-type-body: 400 .875rem/1.5 var(--sf-ui);
+  --sf-type-control: 500 .8125rem/1.54 var(--sf-ui);
+  --sf-type-caption: 400 .75rem/1.5 var(--sf-ui);
+  --sf-type-relation: 600 .75rem/1.5 var(--sf-ui);
+  --sf-type-number: 500 .75rem/1.5 var(--sf-ui);
+}
+body { font: var(--sf-type-body); }
+h1 { font: var(--sf-type-title); overflow-wrap: anywhere; }
+h2, legend { font: var(--sf-type-caption); font-weight: 600; color: var(--sf-text-secondary); }
+td { unicode-bidi: isolate; word-break: normal; overflow-wrap: anywhere; }
+td:lang(zh) { font-family: var(--sf-zh); }
+td:lang(he) { font-family: var(--sf-he); text-align: right; }
+td:lang(el) { font-family: var(--sf-el); }
+td:lang(en) { font-family: var(--sf-en); }
+output, kbd, tbody th { font: var(--sf-type-number); font-variant-numeric: tabular-nums; }

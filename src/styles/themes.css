@@ -1,0 +1,35 @@
+.app {
+  color-scheme: light;
+  --sf-bg: light-dark(#FFFFFF, #1B2024);
+  --sf-sidebar: light-dark(#F5F7F8, #151A1E);
+  --sf-toolbar: var(--sf-sidebar);
+  --sf-surface: light-dark(#FFFFFF, #263137);
+  --sf-hover: light-dark(#EDF3F4, #263137);
+  --sf-pressed: light-dark(#E0E9EB, #303C42);
+  --sf-selected: light-dark(#DDF0ED, #193F3B);
+  --sf-border: light-dark(#DCE3E6, #364147);
+  --sf-control-border: light-dark(#76858D, #84949F);
+  --sf-text: light-dark(#1F2C32, #E7EDF0);
+  --sf-text-secondary: light-dark(#505F69, #AFBDC6);
+  --sf-accent: light-dark(#09685E, #7ADBC6);
+  --sf-on-accent: light-dark(#FFFFFF, #1B2024);
+  --sf-focus: light-dark(#175FC1, #8DC2FF);
+  --sf-danger: light-dark(#B12D36, #FFACA9);
+  --sf-relation-series: light-dark(#285B9A, #98C5FF);
+  --sf-relation-concession: light-dark(#994916, #F1B583);
+  --sf-relation-purpose: light-dark(#645099, #C7B4FF);
+  --sf-relation-unknown: var(--sf-text-secondary);
+  --sf-shadow-popup: 0 4px 16px light-dark(#1024301A, #00000040);
+  color: var(--sf-text);
+  background: var(--sf-bg);
+  accent-color: var(--sf-accent);
+}
+.app[data-theme=dark] { color-scheme: dark; }
+@media (prefers-color-scheme: dark) {
+  .app[data-theme=system] { color-scheme: dark; }
+}
+.series { color: var(--sf-relation-series); }
+.concession { color: var(--sf-relation-concession); }
+.purpose { color: var(--sf-relation-purpose); }
+.unknown { color: var(--sf-relation-unknown); }
+.error { color: var(--sf-danger); }

@@ -1,0 +1,54 @@
+:root {
+  --sf-space-0: 0;
+  --sf-space-1: 2px;
+  --sf-space-2: 4px;
+  --sf-space-3: 6px;
+  --sf-space-4: 8px;
+  --sf-space-5: 12px;
+  --sf-space-6: 16px;
+  --sf-space-7: 20px;
+  --sf-space-8: 24px;
+  --sf-space-9: 32px;
+  --sf-radius-xs: 3px;
+  --sf-radius-sm: 5px;
+  --sf-radius-md: 7px;
+  --sf-radius-lg: 10px;
+  --sf-border-width: 1px;
+  --sf-focus-width: 2px;
+  --sf-focus-offset: 2px;
+  --sf-duration-fast: 100ms;
+  --sf-duration-normal: 160ms;
+  --sf-duration-panel: 200ms;
+  --sf-icon-sm: 14px;
+  --sf-icon: 17px;
+  --sf-icon-lg: 20px;
+  --sf-icon-brand: 24px;
+  --sf-target-touch: 44px;
+  --sf-control: 32px;
+  --sf-grip: 8px;
+  --sf-shadow-none: none;
+  --sf-stroke: 1.6;
+  --sf-cell-y: 9px;
+  --sf-cell-x: 12px;
+  --sf-heading: 34px;
+  --sf-gutter: 24px;
+}
+[data-density="compact"] {
+  --sf-control: 28px;
+  --sf-cell-y: 6px;
+  --sf-cell-x: 10px;
+  --sf-heading: 30px;
+  --sf-gutter: 16px;
+}
+[data-density="comfortable"] {
+  --sf-control: 36px;
+  --sf-cell-y: 13px;
+  --sf-cell-x: 16px;
+  --sf-heading: 38px;
+  --sf-gutter: 32px;
+}
+/* Reserved input size overrides. No platform-specific UI. */
+[data-input="touch"] { --sf-control: var(--sf-target-touch); --sf-grip: 20px; }
+@media (prefers-reduced-motion: reduce) {
+  :root { --sf-duration-fast: 0ms; --sf-duration-normal: 0ms; --sf-duration-panel: 0ms; }
+}
