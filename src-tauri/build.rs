@@ -24,5 +24,5 @@ fn main() {
     let attributes = tauri_build::Attributes::new()
         .app_manifest(manifest)
         .capabilities_path_pattern(capability.leak());
-    tauri_build::try_build(attributes).expect("failed to build ScriptureFlow");
+    tauri_build::try_build(attributes).expect("failed to build Miqranema");
 }

@@ -8,5 +8,5 @@ pub fn run() {
             files::save_project
         ])
         .run(tauri::generate_context!())
-        .expect("error while running ScriptureFlow");
+        .expect("error while running Miqranema");
 }

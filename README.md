@@ -1,9 +1,11 @@
-# 经流 · ScriptureFlow
+# 经绎 · Miqranema
 
 **An offline workbench for tracing how clauses fit together across Chinese, Hebrew, Greek and English.**  
 **离线经文结构分析工具** · M5.13 · 0.5.13 · Source preview · [GPL-3.0-only](LICENSE)
 
-A short clause can move to a different position in translation. ScriptureFlow lets you divide the text, show what depends on what and review how other editions line up. It keeps the source text apart from your interpretation. You can reopen the analysis as a local file and revise it later. No account or hosted Bible API is required for study.
+**循文理脉，绎见其义。**　从一句经文起，分出短语，标明依附，再循着关系读回整段。
+
+A short clause can move to a different position in translation. Miqranema lets you divide the text, show what depends on what and review how other editions line up. It keeps the source text apart from your interpretation. You can reopen the analysis as a local file and revise it later. No account or hosted Bible API is required for study.
 
 ![Ephesians 2:8–9 in the Chinese phrase editor with grouping, inline highlights and dependency arrows](docs/phrasing.png)
 
@@ -59,4 +61,10 @@ Start with [contributing](CONTRIBUTING.md) or [security reporting](SECURITY.md).
 
 Copyright © 2026 ScriptureFlow contributors. Original project code is licensed under the GNU General Public License, version 3 only, without warranty. See [LICENSE](LICENSE). Scripture texts and outside dependencies retain their own terms. Read [NOTICE](public/NOTICE.txt), [text sources and hashes](docs/SCRIPTURE_SOURCES.md) and [dependency inventory](docs/DEPENDENCIES.md).
 
-经流为独立开发项目。ScriptureFlow 是本项目的工作名称，与其他同名产品及各经文提供方无隶属或背书关系。
+## Why Miqranema? · 名字的来历
+
+“经”是经文，也是织物的纵线。“绎”本指抽丝。读一段话，先顺着一个词找到它所依附的句子，再顺着句子读出整段的意思。
+
+Miqranema is a coined name. It joins Hebrew **מִקְרָא** (*miqra*, “reading” in Nehemiah 8:8) and Greek **νῆμα** (*nēma*, “thread”). The lines on the page record the reader’s analysis. The underlying text stays intact.
+
+Earlier builds used the working name ScriptureFlow. Existing `.sflow` files, the application identifier and local storage keys remain unchanged. This project is independent of other similarly named products and of the text providers.

@@ -97,7 +97,7 @@ export function Columns({ t, prefs, change, original }: Controls) {
 export function AppMenu(controls: Controls) {
   const { t, prefs, change, expanded, toggle } = controls;
   return <header data-region>
-    <strong><Icon name="book" />ScriptureFlow <span>经流</span></strong>
+    <strong><Icon name="book" />Miqranema <span>经绎</span></strong>
     <Menu label={t.file}><FileButtons controls={controls} full /></Menu>
     <Menu label={t.view}>
       <button onClick={toggle} aria-pressed={expanded}>{t.sidebar}<kbd>Ctrl+B</kbd></button>

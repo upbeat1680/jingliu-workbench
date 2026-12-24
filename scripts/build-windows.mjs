@@ -7,7 +7,7 @@ import {fileURLToPath} from "node:url";
 const files=["package.json","package-lock.json","tsconfig.json","tsconfig.node.json","vite.config.ts",
   "index.html","src","tests","scripts","Build-Windows.cmd","public","src-tauri/Cargo.lock","src-tauri/Cargo.toml",
   "src-tauri/tauri.conf.json","src-tauri/tauri.windows.conf.json","src-tauri/build.rs","src-tauri/src",
-  "src-tauri/icons","src-tauri/ScriptureFlow.svg","src-tauri/capabilities","src-tauri/permissions"];
+  "src-tauri/icons","src-tauri/Miqranema.svg","src-tauri/capabilities","src-tauri/permissions"];
 function plain(path) {
   const s=lstatSync(path);
   if(s.isSymbolicLink()||(!s.isDirectory()&&!s.isFile()))throw Error("Unexpected file type: "+path);
@@ -52,14 +52,14 @@ export function collect(stage){
   const nsis=join(release,"bundle","nsis");
   const candidates=readdirSync(nsis).filter(x=>/\.exe$/i.test(x));
   if(candidates.length!==1)throw Error("Expected exactly one NSIS installer");
-  const app=join(release,"scriptureflow.exe");
+  const app=join(release,"miqranema.exe");
   const installer=join(nsis,candidates[0]);
   if(checkPE(app)!==0x8664)throw Error("Expected x64 application");
   checkPE(installer);
   const out=join(stage,"Output");
   mkdirSync(out);
   const sums=[];
-  for(const [src,name] of [[app,"ScriptureFlow.exe"],[installer,candidates[0]]]){
+  for(const [src,name] of [[app,"Miqranema.exe"],[installer,candidates[0]]]){
     const dest=join(out,name);
     const expected=hash(src);
     copyFileSync(src,dest,constants.COPYFILE_EXCL);

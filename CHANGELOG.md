@@ -2,6 +2,11 @@
 
 These are development milestones imported as one source snapshot. They describe features, not a history of public releases.
 
+## Naming update
+
+- The workbench is now 经绎 · Miqranema. The Windows build, document exports and menus use the new name.
+- Existing .sflow files, local draft keys, preferences and the installed application identifier remain compatible. Keep a separate backup of drafts before switching builds.
+
 ## 0.5.13 · source preview
 
 - Mark several lines with one undo action. Move an arrow endpoint by a character or word.

@@ -597,7 +597,7 @@ export function PhraseWorkbench({ initial, prefs, change, leave }: Props) {
   const warning = notice && !["gripHint","saved", "opened", "exported", "cancelled", "exampleNote","logicNote"].includes(notice);
   return <div className="app phrasing" data-pen={pen} data-layer={layer??undefined} data-calm={calm} data-map={!logic&&!!session&&(!details||reading)} data-active-mode={logic?"logic":"phrase"} data-theme={prefs.theme} data-density={prefs.density}>
     <header>
-      <strong><Icon name="book" />ScriptureFlow <span>经流</span><small className="version-tag">M5.13</small></strong>
+      <strong><Icon name="book" />Miqranema <span>经绎</span><small className="version-tag">M5.13</small></strong>
       <button aria-label={t.back} disabled={busy} onClick={() => request("back")}>
         <span className="phrase-full">{t.back}</span><span className="phrase-short">{t.shortBack}</span></button>
       <div className="spacer" />

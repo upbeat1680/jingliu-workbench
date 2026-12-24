@@ -1835,6 +1835,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "miqranema"
+version = "0.5.13"
+dependencies = [
+ "serde_json",
+ "tauri",
+ "tauri-build",
+ "windows-sys 0.61.2",
+]
+
+[[package]]
 name = "muda"
 version = "0.22.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2564,16 +2574,6 @@ name = "scopeguard"
 version = "1.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49"
-
-[[package]]
-name = "scriptureflow"
-version = "0.5.13"
-dependencies = [
- "serde_json",
- "tauri",
- "tauri-build",
- "windows-sys 0.61.2",
-]
 
 [[package]]
 name = "selectors"

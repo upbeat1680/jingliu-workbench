@@ -40,7 +40,7 @@ export async function saveProject(project: DocumentProject): Promise<SaveResult>
   if (isTauri()) return await invoke<boolean>("save_project", { data }) ? "saved" : "cancelled";
   const link = document.createElement("a");
   link.href = URL.createObjectURL(new Blob([data], { type: "application/json" }));
-  link.download = "ScriptureFlow.sflow";
+  link.download = "Miqranema.sflow";
   try { link.click(); }
   finally { setTimeout(() => URL.revokeObjectURL(link.href), 60_000); }
   return "exported";

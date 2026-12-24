@@ -55,6 +55,7 @@ dist-ssr
 *.user
 *.local.*
 /ScriptureFlow-*.html
+/Miqranema-*.html
 /build.local/
 /private/
 /coverage/

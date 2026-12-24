@@ -41,7 +41,7 @@ function render(host:HTMLElement,title:string,credit:string,wide:boolean){
   for(const [n,slice] of slices.entries()){
     const paper=el("article","proof-page");
     const heading=el("div","proof-head");
-    heading.append(el("bdi","proof-title",title),el("span","","ScriptureFlow  /  经流"));
+    heading.append(el("bdi","proof-title",title),el("span","","Miqranema  /  经绎"));
     const crop=el("div","proof-crop");
     crop.style.height=(slice.end-slice.top)*scale+"px";
     const canvas=host.cloneNode(false) as HTMLElement;

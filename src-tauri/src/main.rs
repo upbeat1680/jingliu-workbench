@@ -2,5 +2,5 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 fn main() {
-    scriptureflow_lib::run()
+    miqranema_lib::run()
 }

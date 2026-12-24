@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "ScriptureFlow",
+  "productName": "Miqranema",
   "version": "0.5.13",
   "identifier": "org.scriptureflow.app",
   "build": {
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "ScriptureFlow · 经流",
+        "title": "Miqranema · 经绎",
         "width": 1280,
         "height": 820,
         "minWidth": 720,

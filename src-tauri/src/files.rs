@@ -13,7 +13,7 @@ fn choose(window: &tauri::Window, save: bool) -> Result<Option<PathBuf>> {
     native_dialog(
         window.hwnd().map_err(|_| "dialog")?.0,
         save,
-        if save { "ScriptureFlow.sflow" } else { "" },
+        if save { "Miqranema.sflow" } else { "" },
     )
 }
 
@@ -30,7 +30,7 @@ fn native_dialog(
     for (slot, unit) in name.iter_mut().take(32767).zip(suggested.encode_utf16()) {
         *slot = unit;
     }
-    let filter: Vec<_> = "ScriptureFlow (*.sflow;*.json)\0*.sflow;*.json\0\0"
+    let filter: Vec<_> = "Miqranema (*.sflow;*.json)\0*.sflow;*.json\0\0"
         .encode_utf16()
         .collect();
     let extension: Vec<_> = "sflow\0".encode_utf16().collect();

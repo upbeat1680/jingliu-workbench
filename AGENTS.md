@@ -6,7 +6,7 @@
 
 M0 已经负责人验收。负责人已批准 M1 单文本编辑器，保留 M0.1 工作台和旧项目兼容性。按负责人要求，后续从内置库选择经文，不再要求用户粘贴正文。保留剪贴输入旧项目的读取能力。具体范围见 docs/M1.md。后续界面变更先阅读 docs/DESIGN_SYSTEM.md、docs/UX_GUIDELINES.md 和 docs/ACCESSIBILITY.md。
 
-- 遵循 ScriptureFlow Design System 0.1。Apple-inspired Academic Workbench 的原则为 Calm、Precise、Scholarly。以经文和左右逻辑关系图为视觉中心，保留系统窗口行为和经流青品牌。避免装饰卡片、玻璃效果、渐变与多余阴影。
+- 遵循 Miqranema Design System 0.1。Apple-inspired Academic Workbench 的原则为 Calm、Precise、Scholarly。以经文和左右逻辑关系图为视觉中心，保留系统窗口行为和经绎青品牌。避免装饰卡片、玻璃效果、渐变与多余阴影。
 - 使用 src/styles 中的语义令牌，覆盖浅色、深色、跟随系统及 Windows 强制颜色。标准密度默认中文和英语 18px、希伯来语 22px、希腊语 19px，侧栏 200px，简体中文，综合视图。保留触控尺寸令牌，当前不开发移动端。
 - 优先压缩外围留白。不得以固定行高、裁切或拆分组合字符提高密度。保持 RTL 隔离、LTR 编号、语种标记、实际行盒测量和一份可朗读的树结构。关系类别同时用文字表达。
 - 主要操作可用键盘完成。图标按钮必须有本地化提示和可访问名称。保证焦点可见、缩放可用、窄屏仅分析画布横向滚动。打印使用独立参数。

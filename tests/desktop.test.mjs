@@ -25,7 +25,7 @@ test("M5 opens on local passage picker and keeps the original app identifier",()
   assert.equal(cfg.version,json("package.json").version);
   assert.equal(cfg.version,json("package-lock.json").packages[""].version);
   assert.ok(read("src-tauri/Cargo.toml").includes('version = "'+cfg.version+'"'));
-  assert.ok(read("src-tauri/Cargo.lock").replaceAll("\r\n","\n").includes('name = "scriptureflow"\nversion = "'+cfg.version+'"'));
+  assert.ok(read("src-tauri/Cargo.lock").replaceAll("\r\n","\n").includes('name = "miqranema"\nversion = "'+cfg.version+'"'));
   assert.deepEqual(json("src-tauri/capabilities/default.json").permissions,[]);
   const win=json("src-tauri/tauri.windows.conf.json").bundle;
   assert.deepEqual(win.targets,["nsis"]);
@@ -67,4 +67,29 @@ for(const count of [80,176])test("Psalm 119 · "+count+" verses · all three edi
   assert.ok(n.focus);
   const note=logicalEdit(n.editor,{type:"note",id:n.focus,text:"אֲנִי · ἀγάπη"}).editor;
   assert.deepEqual(parseDocument(serializeDocument(note.project)),note.project);
+});
+
+test("Miqranema identity covers the web, desktop, project downloads and printed pages",()=>{
+  const cfg=json("src-tauri/tauri.conf.json");
+  assert.equal(cfg.productName,"Miqranema");
+  assert.equal(cfg.app.windows[0].title,"Miqranema · 经绎");
+  assert.ok(read("index.html").includes("<title>"+cfg.app.windows[0].title+"</title>"));
+  for(const file of ["src/ui/AppMenu.tsx","src/ui/PhraseWorkbench.tsx","src/layout/report.ts","src/ui/ReadingProof.tsx"]){
+    const text=read(file);
+    assert.match(text,/Miqranema.*经绎/,file);
+    assert.doesNotMatch(text,/ScriptureFlow|经流/,file);
+  }
+  for(const file of ["src/persistence/files.ts","src-tauri/src/files.rs"])
+    assert.ok(read(file).includes("Miqranema.sflow"),file);
+  assert.ok(read("src/ui/Report.tsx").includes("Miqranema-"));
+  assert.equal(json("package.json").name,"miqranema");
+  assert.equal(json("package-lock.json").packages[""].name,"miqranema");
+  assert.ok(read("src-tauri/Cargo.toml").includes('name = "miqranema"'));
+  assert.ok(read("tests/browser-safety.mjs").includes('"miqranema.exe"'));
+});
+
+test("the new display name preserves existing drafts and preference namespaces",()=>{
+  assert.ok(read("src/persistence/drafts.ts").includes('"org.scriptureflow.projects"'));
+  assert.ok(read("src/preferences/storage.ts").includes('"scriptureflow.preferences.v1"'));
+  assert.ok(read("src/ui/DraftLibrary.tsx").includes('"scriptureflow.local-drafts.v1"'));
 });

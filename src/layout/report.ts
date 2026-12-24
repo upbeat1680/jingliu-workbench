@@ -299,7 +299,7 @@ export function sheets(project:PhraseProject,settings:PrintSettings,measure:Meas
   pages.forEach((page,i)=>{
     const f=page.fixed;
     label(f,36,42,title[0]+(title.length>1?"…":""),23,"ui",ink,true);
-    label(f,w-204,42,"ScriptureFlow  /  经流",15,"ui",teal,true);
+    label(f,w-204,42,"Miqranema  /  经绎",15,"ui",teal,true);
     box(f,36,59,w-72,2,teal);
     if(i<total){
       label(f,x0+6,89,t("行 / 节","Row / ref"),13,"ui",grey,true);

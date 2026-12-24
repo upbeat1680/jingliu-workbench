@@ -84,7 +84,7 @@ export function Report({project,logic,zh,close}:Props){
       const blob=ext==="png"?await png(pages[idx]):new Blob([new XMLSerializer().serializeToString(svg)],{type:"image/svg+xml;charset=utf-8"});
       const link=document.createElement("a");
       link.href=URL.createObjectURL(blob);
-      link.download="ScriptureFlow-"+(logic?"logic":"phrases")+"-"+String(idx+1).padStart(2,"0")+"."+ext;
+      link.download="Miqranema-"+(logic?"logic":"phrases")+"-"+String(idx+1).padStart(2,"0")+"."+ext;
       try{link.click();}finally{setTimeout(()=>URL.revokeObjectURL(link.href),60000);}
       setNotice(t("已请求下载当前页，请核对文件。","Download requested. Check your file."));
     }catch{setNotice(t("导出失败，请改用打印。","Export failed. Try printing."));}

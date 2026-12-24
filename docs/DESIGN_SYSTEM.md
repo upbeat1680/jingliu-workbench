@@ -1,10 +1,10 @@
-# ScriptureFlow Design System 0.1
+# Miqranema Design System 0.1
 
 ## 设计方向
 
-Apple-inspired Academic Workbench 面向长时间进行文本比较和经文结构研究的桌面用户。本规范是经流项目的独立设计决定。保留宿主平台窗口与文件选择方式，UI 内部使用本地系统字体和原创 SVG。
+Apple-inspired Academic Workbench 面向长时间进行文本比较和经文结构研究的桌面用户。本规范是经绎项目的独立设计决定。保留宿主平台窗口与文件选择方式，UI 内部使用本地系统字体和原创 SVG。
 
-- **Calm**　中性表面、经流青选中态，装饰让位于经文。阴影仅用于临时浮层。避免玻璃、渐变和装饰卡片。
+- **Calm**　中性表面、经绎青选中态，装饰让位于经文。阴影仅用于临时浮层。避免玻璃、渐变和装饰卡片。
 - **Precise**　命题编号、三栏文本与左右关系线共用行盒。字号、字体和列宽变化后以实际行高定位。关系文字保留独立语义。
 - **Scholarly**　多语阅读优先，保留 RTL 和附加符号，演示来源明确，界面偏好与项目内容分离。
 
@@ -34,7 +34,7 @@ Apple-inspired Academic Workbench 面向长时间进行文本比较和经文结�
 | control-border | #76858D | #84949F |
 | text | #1F2C32 | #E7EDF0 |
 | text-secondary、relation-unknown | #505F69 | #AFBDC6 |
-| accent（经流青） | #09685E | #7ADBC6 |
+| accent（经绎青） | #09685E | #7ADBC6 |
 | on-accent | #FFFFFF | #1B2024 |
 | focus | #175FC1 | #8DC2FF |
 | danger | #B12D36 | #FFACA9 |

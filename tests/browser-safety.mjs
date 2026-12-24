@@ -91,7 +91,7 @@ export function prepare(kind) {
   checkedFile(join(base, "tests", "browser.mjs"));
   checkedFile(join(base, "src-tauri", "tauri.conf.json"));
   checkedFile(powershell);
-  const exe = checkedFile(kind === "desktop" ? join(base, "src-tauri", "target", "debug", "scriptureflow.exe")
+  const exe = checkedFile(kind === "desktop" ? join(base, "src-tauri", "target", "debug", "miqranema.exe")
     : edgePath(process.env.EDGE_PATH ?? edgePaths.find(p => existsSync(p))));
   const tests = join(base, "tests");
   const runtime = directory(tests, "runtime.local");
